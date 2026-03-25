@@ -51,7 +51,7 @@
     </style>
     <style name="ShapeAppearanceOverlay.AppTheme.Circle" parent="">
         <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">90dp</item>
+
         <item name="cornerRadius">90dp</item>
     </style>
 

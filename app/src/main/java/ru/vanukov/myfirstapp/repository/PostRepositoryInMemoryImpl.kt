@@ -27,7 +27,8 @@ class PostRepositoryInMemoryImpl : PostRepository {
             likedByMe = false,
             likes = 999,
             shares = 25,
-            views = 5700
+            views = 5700,
+            video = null
         ),
         Post(
             id = 2,
@@ -37,7 +38,8 @@ class PostRepositoryInMemoryImpl : PostRepository {
             likedByMe = false,
             likes = 342,
             shares = 89,
-            views = 2300
+            views = 2300,
+            video = null
         ),
         Post(
             id = 3,
@@ -47,7 +49,8 @@ class PostRepositoryInMemoryImpl : PostRepository {
             likedByMe = false,
             likes = 1250,
             shares = 420,
-            views = 8900
+            views = 8900,
+            video = null
         ),
         Post(
             id = 4,
@@ -58,7 +61,8 @@ class PostRepositoryInMemoryImpl : PostRepository {
             likedByMe = false,
             likes = 5678,
             shares = 1234,
-            views = 45000
+            views = 45000,
+            video = null
         ),
         Post(
             id=5,
@@ -69,7 +73,8 @@ class PostRepositoryInMemoryImpl : PostRepository {
             likedByMe=false,
             likes=432,
             shares=56,
-            views=3450
+            views=3450,
+            video = null
         ),
         Post(
             id=6,
@@ -80,7 +85,8 @@ class PostRepositoryInMemoryImpl : PostRepository {
             likedByMe=false,
             likes=2180,
             shares=789,
-            views=12400
+            views=12400,
+            video = null
             ),
         Post(
             id=7,
@@ -91,7 +97,8 @@ class PostRepositoryInMemoryImpl : PostRepository {
             likedByMe=false,
             likes=897,
             shares=124,
-            views=6700
+            views=6700,
+            video = null
             ),
         Post(
             id=8,
@@ -102,7 +109,8 @@ class PostRepositoryInMemoryImpl : PostRepository {
             likedByMe=false,
             likes=1540,
             shares=320,
-            views=10200
+            views=10200,
+            video = null
             ),
         Post(
             id=9,
@@ -113,7 +121,8 @@ class PostRepositoryInMemoryImpl : PostRepository {
             likedByMe=false,
             likes=3120,
             shares=567,
-            views=24500
+            views=24500,
+            video = "https://yandex.ru/video/preview/16847720817787755115"
             ),
         Post(
             id=10,
@@ -124,8 +133,9 @@ class PostRepositoryInMemoryImpl : PostRepository {
             likedByMe=false,
             likes=4567,
             shares=1234,
-            views=31800
-            )
+            views=31800,
+            video = "https://www.youtube.com/watch?v=WhWc3b3KhnY"
+        )
 
     )
 
