@@ -5,6 +5,7 @@ import ru.vanukov.myfirstapp.dto.Post
 import ru.vanukov.myfirstapp.repository.PostRepository
 import ru.vanukov.myfirstapp.repository.PostRepositoryInMemoryImpl
 import android.app.Application
+import android.util.Log
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
@@ -37,10 +38,12 @@ class PostViewModel(application: Application) : AndroidViewModel(application) {
 
     fun save() {
         _edited.value?.let { post ->
+            Log.d("PostViewModel", "Saving post with id=${post.id}, content=${post.content}")
             if (post.content.isNotBlank()) {
                 repository.save(post)
             }
         }
+
         _edited.value = empty
         _editingMode.value = false
     }

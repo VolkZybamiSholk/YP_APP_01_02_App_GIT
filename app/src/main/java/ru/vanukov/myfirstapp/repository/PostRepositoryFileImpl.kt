@@ -1,6 +1,7 @@
 package ru.vanukov.myfirstapp.repository
 
 import android.content.Context
+import android.util.Log
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
 import com.google.gson.Gson
@@ -80,6 +81,7 @@ class PostRepositoryFileImpl(
     }
 
     override fun save(post: Post) {
+        Log.d("PostRepository", "Save called with id=${post.id}")
         posts = if (post.id == 0L) {
             // Создание нового поста
             val newPost = post.copy(
