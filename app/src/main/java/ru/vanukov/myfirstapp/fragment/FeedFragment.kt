@@ -1,19 +1,14 @@
 package ru.vanukov.myfirstapp
-import android.content.Intent
-import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.widget.Toast
 import ru.vanukov.myfirstapp.dto.Post
-import androidx.activity.viewModels
 import ru.vanukov.myfirstapp.viewmodel.PostViewModel
 import ru.vanukov.myfirstapp.adapter.PostsAdapter
 import android.view.View
 import android.view.ViewGroup
-import androidx.core.widget.addTextChangedListener
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.activityViewModels
-import androidx.fragment.app.viewModels
 import androidx.navigation.fragment.findNavController
 import ru.vanukov.myfirstapp.activity.EditPostContract
 import ru.vanukov.myfirstapp.adapter.OnPostInteractionListener
@@ -43,7 +38,6 @@ class FeedFragment : Fragment() {
         }
 
         override fun onEdit(post: Post) {
-            // Пока оставим заглушку, реализуем позже
             // Запускаем редактирование существующего поста с текстом
             viewModel.edit(post) // post — выбранный пост с id != 0
             findNavController().navigate(R.id.newPostFragment)

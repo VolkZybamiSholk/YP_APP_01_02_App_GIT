@@ -6,7 +6,6 @@ import android.widget.PopupMenu
 import android.widget.Toast
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.activityViewModels
-import androidx.fragment.app.viewModels
 import androidx.navigation.fragment.findNavController
 import ru.vanukov.myfirstapp.R
 import ru.vanukov.myfirstapp.databinding.FragmentPostDetailBinding

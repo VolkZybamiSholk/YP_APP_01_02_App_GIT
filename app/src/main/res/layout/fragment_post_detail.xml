@@ -18,7 +18,7 @@
             android:contentDescription="@string/avatar_description"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent"
-            tools:src="@android:drawable/sym_def_app_icon" />
+            android:src="@drawable/icon_avatar" />
 
         <TextView
             android:id="@+id/author"

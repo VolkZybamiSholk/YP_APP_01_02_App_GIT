@@ -5,9 +5,9 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.Toast
+import androidx.activity.addCallback
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.activityViewModels
-import androidx.fragment.app.viewModels
 import androidx.navigation.fragment.findNavController
 import ru.vanukov.myfirstapp.R
 import ru.vanukov.myfirstapp.databinding.FragmentNewPostBinding
@@ -31,12 +31,27 @@ class NewPostFragment : Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+        requireActivity().onBackPressedDispatcher.addCallback(viewLifecycleOwner) {
+            val text = binding.edit.text.toString()
+            if (text.isNotBlank()) {
+                viewModel.saveDraft(text)
+            }
+            findNavController().popBackStack()
+        }
+        //
+        viewModel.draft.observe(viewLifecycleOwner) { draftText ->
+            if (draftText.isNotBlank()) {
+                binding.edit.setText(draftText)
+            }
+        }
+
+
         viewModel.edited.observe(viewLifecycleOwner) { post ->
+            // Устанавливаем текст только если редактируем существующий пост
             if (post.id != 0L) {
                 binding.edit.setText(post.content)
-            } else {
-                binding.edit.setText("")
             }
+            // Для нового поста (id == 0) текст не трогаем, чтобы не затирать черновик
         }
 
         // Получаем текст для редактирования из аргументов

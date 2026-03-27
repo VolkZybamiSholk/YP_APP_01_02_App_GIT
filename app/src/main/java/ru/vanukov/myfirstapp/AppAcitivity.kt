@@ -2,17 +2,7 @@ package ru.vanukov.myfirstapp
 import android.content.Intent
 import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
-import android.widget.Toast
-import ru.vanukov.myfirstapp.dto.Post
-import androidx.activity.viewModels
-import ru.vanukov.myfirstapp.viewmodel.PostViewModel
-import ru.vanukov.myfirstapp.adapter.PostsAdapter
-import android.view.View
-import androidx.core.widget.addTextChangedListener
 import androidx.navigation.findNavController
-import ru.vanukov.myfirstapp.activity.EditPostContract
-import ru.vanukov.myfirstapp.adapter.OnPostInteractionListener
-import ru.vanukov.myfirstapp.R
 
 
 class AppActivity : AppCompatActivity() {
